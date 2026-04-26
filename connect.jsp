@@ -6,7 +6,7 @@
      
 
 	  	Class.forName("com.mysql.jdbc.Driver");	
-		connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/edm","root","root");
+		connection = DriverManager.getConnection("jdbc:mysql://mysql.railway.internal:3306/railway","root","wghVadb0esAzoXQtkUucEyFZTAMCyxes");
       	String sql="";
 
 	}
